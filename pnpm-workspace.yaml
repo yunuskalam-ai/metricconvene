@@ -1,0 +1,2 @@
+# Supply-chain safeguard: never install a version published less than a day ago.
+minimumReleaseAge: 1440

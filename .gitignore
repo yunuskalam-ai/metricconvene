@@ -1,0 +1,18 @@
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.log
+.DS_Store
+.env
+.env.*
+
+# `pnpm screenshots` takes every page in both themes at two widths for review;
+# only the ones the README shows are kept in the repository.
+docs/screenshots/*.png
+!docs/screenshots/landing-light-1440.png
+!docs/screenshots/landing-dark-1440.png
+!docs/screenshots/demo-overview-dark-1440.png
+!docs/screenshots/demo-recommendations-light-1440.png
+!docs/screenshots/demo-signin-light-375.png
