@@ -1,0 +1,30 @@
+name: Bug report
+description: Something on the site or in the demo is wrong.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the demo and sign in as Analyst
+        2. Go to Recommendations
+        3. …
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser, device and theme
+      placeholder: Chrome 140 on Windows, dark theme
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshots
